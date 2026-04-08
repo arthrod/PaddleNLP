@@ -1,6 +1,6 @@
 deepspeed==0.9.4
 datasets==2.12.0
-transformers==4.30.2
+transformers==5.0.0rc3
 peft @ git+https://github.com/huggingface/peft.git
 torch==2.0.1
 sentencepiece
